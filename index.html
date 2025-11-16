@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nature Sound Player</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="app-body">
+    <div class="container">
+      <h1>Звуки Природы</h1>
+
+      <div class="controls">
+        <h2>Громкость</h2>
+        <input
+          type="range"
+          id="volume-slider"
+          min="0"
+          max="1"
+          step="0.01"
+          value="0.5"
+        />
+
+        <div class="buttons-container">
+          <button
+            data-sound="rain"
+            data-image="rain.jpg"
+            class="sound-button"
+            id="btn-rain"
+          >
+            <img src="assets/rain.jpg" alt="Иконка дождя" />
+            <span class="button-label">Дождь</span>
+          </button>
+
+          <button
+            data-sound="forest"
+            data-image="forest.jpg"
+            class="sound-button"
+            id="btn-forest"
+          >
+            <img src="assets/forest.jpg" alt="Иконка леса" />
+            <span class="button-label">Лес</span>
+          </button>
+
+          <button
+            data-sound="ocean"
+            data-image="ocean.jpg"
+            class="sound-button"
+            id="btn-ocean"
+          >
+            <img src="assets/ocean.jpg" alt="Иконка океана" />
+            <span class="button-label">Океан</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="dist/app.js"></script>
+  </body>
+</html>
